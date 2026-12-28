@@ -11,8 +11,8 @@ A home appliance repair service has 10 visits booked, 3 technicians and 4 custom
 | ✅ Successful LangSmith trace | https://aws.smith.langchain.com/public/86e42b74-6074-4614-95fd-138ba34b84e2/r/01a2bca4-ab2d-7054-b23e-b6b694ac2c20?start_time=2026-12-28T12%3A33%3A58.060856Z |
 | ❌ Failed LangSmith trace (wrong model name) | https://aws.smith.langchain.com/public/dc329ba5-39b2-41d0-a277-a16a15626dab/r/01a2b352-145d-75fa-b45a-25c83aa7121a?start_time=2026-12-26T17%3A07%3A10.556696Z |
 | 🎥 Demo video | PASTE_LINK |
-| 🔀 Agent flow | [docs/flow.md] |
-| 🔌 Integration design | [docs/integration.md] |
+| 🔀 Agent flow | [docs/flow.md](docs/flow.md) |
+| 🔌 Integration design | [docs/integration.md](docs/integration.md) |
  
 ## ✨ What makes it useful
  
